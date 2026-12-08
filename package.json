@@ -1,6 +1,6 @@
 {
   "name": "discord-nhac-tre-bot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Bot nhạc Discord 24/7 chạy trên Railway - 100% tiếng Việt",
   "main": "index.js",
   "engines": {
@@ -10,10 +10,10 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "@discordjs/opus": "^0.9.0",
     "@discordjs/voice": "^0.19.0",
     "discord.js": "^14.16.3",
     "dotenv": "^16.4.7",
-    "libsodium-wrappers": "^0.7.15"
+    "libsodium-wrappers": "^0.7.15",
+    "opusscript": "^0.0.8"
   }
 }
