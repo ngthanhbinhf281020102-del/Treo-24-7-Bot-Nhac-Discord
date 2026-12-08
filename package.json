@@ -1,6 +1,6 @@
 {
   "name": "discord-nhac-tre-bot",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Bot nhạc Discord 24/7 chạy trên Railway - 100% tiếng Việt",
   "main": "index.js",
   "engines": {
