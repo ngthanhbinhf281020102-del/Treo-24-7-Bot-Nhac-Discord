@@ -1,0 +1,5 @@
+[phases.setup]
+nixPkgs = ["nodejs_22", "ffmpeg", "python3", "yt-dlp", "deno"]
+
+[start]
+cmd = "node index.js"
